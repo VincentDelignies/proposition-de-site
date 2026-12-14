@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nous contacter — Château Labrousse</title>
+<meta name="claude:search" content="Page Nous contacter du Château Labrousse : formulaire de contact, adresse 604 Route de Labrousse à Saint-Martin-Lacaussade, téléphone et fax, et visites sur rendez-vous uniquement.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html">Château Labrousse</a>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+    <ul class="menu" id="menu">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="don-de-la-nature.html">Le don de la nature</a></li>
+      <li><a href="artisans.html">Les artisans</a></li>
+      <li><a href="vins.html">Les vins</a></li>
+      <li><a href="journal.html">Journal</a></li>
+      <li><a href="contact.html">Nous contacter</a></li>
+      <li><a class="cta" href="contact.html">Nous visiter</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <span class="eyebrow">Nous contacter</span>
+    <h1>Écrivez-nous ou venez nous voir</h1>
+    <p>Les visites et dégustations se font uniquement sur rendez-vous.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split" style="align-items:start">
+    <div class="reveal">
+      <span class="eyebrow">Vos coordonnées</span>
+      <h2>Un message ?</h2>
+      <form id="contact-form" novalidate style="margin-top:1.5rem">
+        <div class="form-grid">
+          <div class="field"><label for="nom">Nom et prénom *</label><input id="nom" name="nom" required></div>
+          <div class="field"><label for="mail">E-mail *</label><input id="mail" name="mail" type="email" required></div>
+          <div class="field"><label for="adresse">Adresse</label><input id="adresse" name="adresse"></div>
+          <div class="field"><label for="cp">Code postal</label><input id="cp" name="cp"></div>
+          <div class="field"><label for="ville">Ville</label><input id="ville" name="ville"></div>
+          <div class="field"><label for="tel">Téléphone</label><input id="tel" name="tel" type="tel"></div>
+          <div class="field full"><label for="msg">Votre message *</label><textarea id="msg" name="msg" required></textarea></div>
+          <div class="field full"><label for="captcha">Protection contre les spams</label><input id="captcha" name="captcha" placeholder="Recopiez le code affiché"></div>
+        </div>
+        <button type="submit" class="btn btn-primary" style="margin-top:1.4rem">Envoyer le message</button>
+        <div class="form-ok" id="contact-ok" aria-live="polite"></div>
+      </form>
+    </div>
+
+    <div class="info-cards reveal" style="margin-top:4.5rem">
+      <div class="info-card"><small>Adresse</small><p>604 Route de Labrousse<br>33 390 Saint-Martin-Lacaussade</p>
+        <p style="margin-top:.6rem"><a href="https://www.google.com/maps/search/?api=1&query=604+Route+de+Labrousse+33390+Saint-Martin-Lacaussade" target="_blank" rel="noopener">Voir l'itinéraire →</a></p></div>
+      <div class="info-card"><small>Téléphone</small><p><a href="tel:+33557325161">05 57 32 51 61</a></p></div>
+      <div class="info-card"><small>Fax</small><p>05 57 32 51 38</p></div>
+      <div class="info-card"><small>Visites</small><p>Sur rendez-vous uniquement, pour une visite ou une dégustation.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><span class="brand">Château Labrousse</span><p>Jacques et Sabrina Chardat · AOC Blaye Côtes de Bordeaux<br>604 Route de Labrousse, 33 390 Saint-Martin-Lacaussade</p></div>
+      <ul><li><a href="don-de-la-nature.html">Le don de la nature</a></li><li><a href="artisans.html">Les artisans</a></li><li><a href="vins.html">Les vins</a></li></ul>
+      <ul><li><a href="journal.html">Journal</a></li><li><a href="contact.html">Nous contacter</a></li></ul>
+    </div>
+    <div class="bottom">
+      <span>Tous droits réservés · <a href="mentions-legales.html">Mentions légales</a> · <a href="https://www.chateau-labrousse.com/sitemap.php">Plan du site</a></span>
+      <span class="loi">L'abus d'alcool est dangereux pour la santé · Consommez avec modération</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les vins — Château Labrousse</title>
+<meta name="claude:search" content="Page Les vins du Château Labrousse : un rouge et un blanc en AOC Blaye Côtes de Bordeaux. En faisant défiler la page, la photo de chaque bouteille pivote et ses caractéristiques s'affichent : robe, nez, garde, distinctions et accords mets-vins.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html">Château Labrousse</a>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+    <ul class="menu" id="menu">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="don-de-la-nature.html">Le don de la nature</a></li>
+      <li><a href="artisans.html">Les artisans</a></li>
+      <li><a href="vins.html">Les vins</a></li>
+      <li><a href="journal.html">Journal</a></li>
+      <li><a href="contact.html">Nous contacter</a></li>
+      <li><a class="cta" href="contact.html">Nous visiter</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <span class="eyebrow">Les vins</span>
+    <h1>Deux cuvées, une même terre</h1>
+    <p>Un rouge à faire vieillir et un blanc élevé douze mois en barrique, tous deux en AOC Blaye Côtes de Bordeaux. Faites défiler pour les découvrir.</p>
+  </div>
+</section>
+
+<!-- Séquence 1 : le rouge -->
+<div class="vin-sequence">
+  <div class="vin-block" id="block-rouge">
+    <div class="vin-pin">
+      <div class="bottle-stage"><img class="bottle" src="img/bouteille-rouge.png" alt="Bouteille de Château Labrousse Rouge"></div>
+      <div class="vin-panel">
+        <span class="vin-name">Rouge · AOC Blaye Côtes de Bordeaux</span>
+        <div class="progress"><span></span><span></span><span></span><span></span><span></span></div>
+        <div class="feat on"><div class="n">01</div><h3>La robe</h3><p>Une robe profonde et brillante, qui invite à regarder le verre avant de le boire.</p></div>
+        <div class="feat"><div class="n">02</div><h3>Le nez</h3><p>Un bouquet élégant qui associe le fruit et le bois.</p></div>
+        <div class="feat"><div class="n">03</div><h3>La garde</h3><p>Un vin à faire vieillir. Carafez-le ou ouvrez-le à l'avance, et servez à 18-19 °C.</p></div>
+        <div class="feat"><div class="n">04</div><h3>Les distinctions</h3>
+          <ul>
+            <li><b>2016</b> : argent et or, concours internationaux</li>
+            <li><b>2017</b> : or, Lyon 2018 ; argent, Vinalies 2018</li>
+            <li><b>2018</b> : or, Féminalise 2019 ; or, Concours de Bordeaux 2019 ; 90/100, Decanter 2019</li>
+            <li><b>2019</b> : or, Lyon 2020 ; or, Citadelles du Vins 2020 ; 93/100, Decanter 2020</li>
+            <li><b>2020</b> : or, Concours de Bordeaux 2021</li>
+          </ul>
+        </div>
+        <div class="feat"><div class="n">05</div><h3>Les accords</h3><p>Un plat de viande rôtie le met en valeur.</p>
+          <img class="dish" src="img/accord-rouge.jpg" alt="Rôti de bœuf et sa sauce">
+          <div class="pair"><span>Magret de canard aux cèpes</span><span>Lapin aux pruneaux</span><span>Rôti de bœuf</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Séquence 2 : le blanc -->
+  <div class="vin-block" id="block-blanc">
+    <div class="vin-pin">
+      <div class="bottle-stage"><img class="bottle" src="img/bouteille-blanche.png" alt="Bouteille de Château Labrousse Blanc"></div>
+      <div class="vin-panel">
+        <span class="vin-name">Blanc · AOC Blaye Côtes de Bordeaux Blanc</span>
+        <div class="progress"><span></span><span></span><span></span><span></span></div>
+        <div class="feat on"><div class="n">01</div><h3>La vendange</h3><p>Vendangé à la main, à pleine maturité.</p></div>
+        <div class="feat"><div class="n">02</div><h3>L'élevage</h3><p>Douze mois en barrique, pour une robe dorée et une note de vanille.</p></div>
+        <div class="feat"><div class="n">03</div><h3>La bouche</h3><p>Ample, ronde et fraîche. Arômes d'agrumes et de fruits confits. Il se garde ou se boit dès maintenant.</p></div>
+        <div class="feat"><div class="n">04</div><h3>Les accords</h3><p>À servir à 13-14 °C, avec les plats ci-dessous.</p>
+          <img class="dish" src="img/accord-blanc.jpg" alt="Brochettes de Saint-Jacques snackées">
+          <div class="pair"><span>Foie gras</span><span>Saint-Jacques snackées</span><span>Fromages de brebis ou de vache affinés</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="bg-soft" style="padding-top:5rem">
+  <div class="wrap">
+    <div class="head reveal">
+      <div>
+        <span class="eyebrow">Accords et conseils</span>
+        <h2>À table avec Labrousse</h2>
+      </div>
+      <p>Le site ne publie pas de prix : contactez le domaine pour les tarifs et les disponibilités.</p>
+    </div>
+    <div class="card-grid reveal">
+      <article class="card">
+        <img class="dish" src="img/accord-rouge.jpg" alt="Rôti de bœuf et sa sauce">
+        <span class="tag">Rouge</span>
+        <h3>Château Labrousse Rouge</h3>
+        <p>Une robe profonde et brillante, un bouquet élégant qui associe fruit et bois. À carafer ou à ouvrir à l'avance, et à servir à 18-19 °C.</p>
+        <div class="pair" style="margin-top:1.2rem"><span>Magret de canard aux cèpes</span><span>Lapin aux pruneaux</span><span>Rôti de bœuf</span></div>
+      </article>
+      <article class="card">
+        <img class="dish" src="img/accord-blanc.jpg" alt="Brochettes de Saint-Jacques snackées">
+        <span class="tag">Blanc</span>
+        <h3>Château Labrousse Blanc</h3>
+        <p>Vendangé à la main à pleine maturité, puis élevé douze mois en barrique. Arômes d'agrumes et de fruits confits, notes de vanille. À servir à 13-14 °C.</p>
+        <div class="pair" style="margin-top:1.2rem"><span>Foie gras</span><span>Saint-Jacques snackées</span><span>Fromages affinés</span></div>
+      </article>
+    </div>
+    <div style="margin-top:3rem" class="reveal">
+      <a class="btn btn-primary" href="contact.html">Nous contacter</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><span class="brand">Château Labrousse</span><p>Jacques et Sabrina Chardat · AOC Blaye Côtes de Bordeaux<br>604 Route de Labrousse, 33 390 Saint-Martin-Lacaussade</p></div>
+      <ul><li><a href="don-de-la-nature.html">Le don de la nature</a></li><li><a href="artisans.html">Les artisans</a></li><li><a href="vins.html">Les vins</a></li></ul>
+      <ul><li><a href="journal.html">Journal</a></li><li><a href="contact.html">Nous contacter</a></li></ul>
+    </div>
+    <div class="bottom">
+      <span>Tous droits réservés · <a href="mentions-legales.html">Mentions légales</a> · <a href="https://www.chateau-labrousse.com/sitemap.php">Plan du site</a></span>
+      <span class="loi">L'abus d'alcool est dangereux pour la santé · Consommez avec modération</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/bottle.js"></script>
+</body>
+</html>
